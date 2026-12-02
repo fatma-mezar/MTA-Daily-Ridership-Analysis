@@ -234,11 +234,17 @@ The project aims to answer important questions, including:
 
 ## 📂 Project Resources
 
-All project materials, datasets, Python notebooks, SQL queries, dashboards, and final reports are organized in the shared Google Drive folder.
+Explore the project dashboards and access all related files through the links below:
 
-**Google Drive Folder:** [Open Project Files]([https://drive.google.com/drive/folders/1QgqaMcvzNl5xW6pUWvccDULZfH0LPjIQ])
+### 🤖 Forecasting Dashboard
+An interactive dashboard for exploring MTA ridership forecasting results.
 
-**GitHub Repository:** [MTA Daily Ridership Analysis]([https://github.com/fatma-mezar/MTA-Daily-Ridership-Analysis])
+🔗 [Open Forecasting Dashboard](https://mta-forecast-syc9zs4pujnwbr697ctyqk.streamlit.app/)
+
+### 📁 Google Drive – Project Files
+Access the complete project materials, including datasets, analysis files, dashboards, and reports.
+
+🔗 [Open Google Drive Folder](https://drive.google.com/drive/folders/1QgqaMcvzNl5xW6pUWvccDULZfH0LPjIQ)
 
 ## ⏳ Project Status
 
