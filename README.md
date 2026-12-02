@@ -222,7 +222,7 @@ The project aims to answer important questions, including:
 
 | Team Member | Responsibilities |
 |---|---|
-| **Fatma Sayed** (Team Leader) | Project leadership, presentation, documentation, Power BI visualization, and data exploration using Python |
+| **Fatma Sayed** | (Team Leader), Project leadership, presentation, documentation, Power BI visualization, and data exploration using Python |
 | **Aya Kourany** | Power BI data modeling, SQL analysis, and forecasting using Python |
 | **Fatma Osama** | Data cleaning, data preparation, and Excel dashboard development |
 | **Mohamed Moumen** | Tableau visualization and dashboard development |
@@ -236,9 +236,9 @@ The project aims to answer important questions, including:
 
 All project materials, datasets, Python notebooks, SQL queries, dashboards, and final reports are organized in the shared Google Drive folder.
 
-**Google Drive Folder:** [Open Project Files]([INSERT_GOOGLE_DRIVE_LINK](https://drive.google.com/drive/folders/1QgqaMcvzNl5xW6pUWvccDULZfH0LPjIQ))
+**Google Drive Folder:** [Open Project Files]([https://drive.google.com/drive/folders/1QgqaMcvzNl5xW6pUWvccDULZfH0LPjIQ])
 
-**GitHub Repository:** [MTA Daily Ridership Analysis]([INSERT_GITHUB_LINK](https://github.com/fatma-mezar/MTA-Daily-Ridership-Analysis))
+**GitHub Repository:** [MTA Daily Ridership Analysis]([https://github.com/fatma-mezar/MTA-Daily-Ridership-Analysis])
 
 ## ⏳ Project Status
 
