@@ -1,0 +1,8 @@
+Service,Service Group,Measure Type
+"AccessARide","Paratransit","Scheduled trips"
+"BridgesTunnels","Roads","Vehicle crossings"
+"Bus","Bus","Riders"
+"LIRR","Rail","Riders"
+"MetroNorth","Rail","Riders"
+"Staten Island Railway","Rail","Riders"
+"Subway","Rail","Riders"
